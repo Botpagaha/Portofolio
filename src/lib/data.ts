@@ -14,11 +14,11 @@ export const profile = {
     { value: "3+", label: "Tahun belajar & berkarya" },
     { value: "5", label: "Stack dikuasai" },
   ],
-  email: "halo@domainmu.dev",
+  email: "miftahulhidayat240806@gmail.com",
   socials: [
-    { label: "GitHub", short: "Gh", href: "https://github.com/username" },
-    { label: "LinkedIn", short: "In", href: "https://linkedin.com/in/username" },
-    { label: "Instagram", short: "Ig", href: "https://instagram.com/username" },
+    { label: "GitHub", short: "Gh", href: "https://github.com/Botpagaha" },
+    { label: "LinkedIn", short: "In", href: "https://www.linkedin.com/in/miftahul-hidayat-80ba00438/" },
+    { label: "Instagram", short: "Ig", href: "https://www.instagram.com/miftahulhidayat_24" },
   ],
   cv: "/cv.pdf",
 };
@@ -93,22 +93,22 @@ export const services: {
   desc: string;
   icon: ServiceIcon;
 }[] = [
-  {
-    title: "Pengembangan Web",
-    desc: "Situs dan aplikasi web yang cepat, aman, dan mudah dirawat, dari backend hingga antarmuka.",
-    icon: "code",
-  },
-  {
-    title: "Desain UI/UX",
-    desc: "Tampilan yang bersih dan alur yang jelas, dirancang agar pengguna cepat paham dan nyaman.",
-    icon: "design",
-  },
-  {
-    title: "Aplikasi Mobile & AR",
-    desc: "Aplikasi Android/iOS lintas platform dan pengalaman augmented reality yang interaktif.",
-    icon: "mobile",
-  },
-];
+    {
+      title: "Pengembangan Web",
+      desc: "Situs dan aplikasi web yang cepat, aman, dan mudah dirawat, dari backend hingga antarmuka.",
+      icon: "code",
+    },
+    {
+      title: "Desain UI/UX",
+      desc: "Tampilan yang bersih dan alur yang jelas, dirancang agar pengguna cepat paham dan nyaman.",
+      icon: "design",
+    },
+    {
+      title: "Aplikasi Mobile & AR",
+      desc: "Aplikasi Android/iOS lintas platform dan pengalaman augmented reality yang interaktif.",
+      icon: "mobile",
+    },
+  ];
 
 export const process = [
   { title: "Diskusi", desc: "Memahami kebutuhan dan tujuan proyek." },
